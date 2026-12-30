@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="152" viewBox="0 0 640 152" role="img" aria-labelledby="title">
+  <title id="title">License Compliance Checker sample · Three entries from an eight-component CycloneDX inventory</title>
+  <style>
+    text { font: 20px "Inter", "Helvetica Neue", Arial, sans-serif; fill: #0a1216 }
+    .metric { font-size: 48px; font-weight: 700; letter-spacing: -1px; fill: #faf7f2 }
+    .label { font-size: 19px; fill: #a9d8e1 }
+    .mono { font: 19px "JetBrains Mono", Menlo, monospace }
+    .paper { fill: #faf7f2 }
+    .line { stroke: #7fa9b1; stroke-width: 2; fill: none }
+    .accent { fill: #0d5463 }
+    .track { fill: #d8eaed }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #eaf1f2 }
+      .paper { fill: #0a1216 }
+      .accent { fill: #5db7c8 }
+      .track { fill: #2a3f49 }
+    }
+  </style>
+  <rect width="640" height="152" rx="9" class="paper"/>
+  <path d="M9 0H178V152H9a9 9 0 0 1-9-9V9a9 9 0 0 1 9-9" fill="#0d5463"/>
+  <text x="89" y="73" text-anchor="middle" class="metric">8</text>
+  <text x="89" y="109" text-anchor="middle" class="label">packages</text>
+  <text x="202" y="33" class="accent" style="font-weight:600">CycloneDX SBOM</text>
+  <path d="M214 46v82h25m-25-32h25m-25-32h25" class="line"/>
+  <g class="accent">
+    <circle cx="239" cy="64" r="4"/><circle cx="239" cy="96" r="4"/><circle cx="239" cy="128" r="4"/>
+  </g>
+  <text x="255" y="70" class="mono">fastapi</text>
+  <text x="255" y="102" class="mono">uvicorn</text>
+  <text x="255" y="134" class="mono">xgboost</text>
+  <path d="M350 64h107m-107 32h107m-107 32h107" class="line" stroke-dasharray="3 5"/>
+  <text x="474" y="70" class="mono">MIT</text>
+  <text x="474" y="102" class="mono">BSD-3-Clause</text>
+  <text x="474" y="134" class="mono">Apache-2.0</text>
+</svg>

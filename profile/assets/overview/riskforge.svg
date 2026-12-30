@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="152" viewBox="0 0 640 152" role="img" aria-labelledby="title">
+  <title id="title">RiskForge sample · Three of ten risk scores fell after mitigation</title>
+  <style>
+    text { font: 20px "Inter", "Helvetica Neue", Arial, sans-serif; fill: #0a1216 }
+    .metric { font-size: 48px; font-weight: 700; letter-spacing: -1px; fill: #faf7f2 }
+    .label { font-size: 19px; fill: #a9d8e1 }
+    .mono { font: 19px "JetBrains Mono", Menlo, monospace }
+    .paper { fill: #faf7f2 }
+    .line { stroke: #7fa9b1; stroke-width: 2; fill: none }
+    .accent { fill: #0d5463 }
+    .track { fill: #d8eaed }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #eaf1f2 }
+      .paper { fill: #0a1216 }
+      .accent { fill: #5db7c8 }
+      .track { fill: #2a3f49 }
+    }
+  </style>
+  <rect width="640" height="152" rx="9" class="paper"/>
+  <path d="M9 0H178V152H9a9 9 0 0 1-9-9V9a9 9 0 0 1 9-9" fill="#0d5463"/>
+  <text x="89" y="73" text-anchor="middle" class="metric">3 / 10</text>
+  <text x="89" y="109" text-anchor="middle" class="label">scores fell</text>
+  <text x="202" y="31" class="accent" style="font-weight:600">Risk</text>
+  <text x="452" y="31" text-anchor="middle" class="accent" style="font-weight:600">Initial</text>
+  <text x="575" y="31" text-anchor="middle" class="accent" style="font-weight:600">Residual</text>
+  <path d="M202 43H616" class="line"/>
+  <text x="202" y="72">Missing data audit</text>
+  <text x="202" y="104">Credit scoring bias</text>
+  <text x="202" y="136">No rights review</text>
+  <path d="M480 65h65l-8-7m8 7-8 7M480 97h65l-8-7m8 7-8 7M480 129h65l-8-7m8 7-8 7" class="line"/>
+  <g text-anchor="middle">
+    <text x="452" y="72" class="mono">20</text><text x="575" y="72" class="mono accent">6</text>
+    <text x="452" y="104" class="mono">12</text><text x="575" y="104" class="mono accent">6</text>
+    <text x="452" y="136" class="mono">12</text><text x="575" y="136" class="mono accent">6</text>
+  </g>
+</svg>

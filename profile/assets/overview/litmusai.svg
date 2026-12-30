@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="152" viewBox="0 0 640 152" role="img" aria-labelledby="title">
+  <title id="title">LitmusAI sample · One red flag for emotion inference at work, nine categories clear</title>
+  <style>
+    text { font: 20px "Inter", "Helvetica Neue", Arial, sans-serif; fill: #0a1216 }
+    .metric { font-size: 48px; font-weight: 700; letter-spacing: -1px; fill: #faf7f2 }
+    .label { font-size: 19px; fill: #a9d8e1 }
+    .mono { font: 19px "JetBrains Mono", Menlo, monospace }
+    .paper { fill: #faf7f2 }
+    .line { stroke: #7fa9b1; stroke-width: 2; fill: none }
+    .accent { fill: #0d5463 }
+    .track { fill: #d8eaed }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #eaf1f2 }
+      .paper { fill: #0a1216 }
+      .accent { fill: #5db7c8 }
+      .track { fill: #2a3f49 }
+    }
+  </style>
+  <rect width="640" height="152" rx="9" class="paper"/>
+  <path d="M9 0H178V152H9a9 9 0 0 1-9-9V9a9 9 0 0 1 9-9" fill="#0d5463"/>
+  <text x="89" y="73" text-anchor="middle" class="metric">1 / 10</text>
+  <text x="89" y="109" text-anchor="middle" class="label">flagged</text>
+  <text x="201" y="37" font-weight="600">Workplace emotion inference</text>
+  <g class="track">
+    <rect x="201" y="55" width="36" height="39" rx="5"/>
+    <rect x="243" y="55" width="36" height="39" rx="5"/>
+    <rect x="285" y="55" width="36" height="39" rx="5"/>
+    <rect x="327" y="55" width="36" height="39" rx="5"/>
+    <rect x="369" y="55" width="36" height="39" rx="5"/>
+    <rect x="411" y="55" width="36" height="39" rx="5"/>
+    <rect x="453" y="55" width="36" height="39" rx="5"/>
+    <rect x="495" y="55" width="36" height="39" rx="5" fill="#a12a2a"/>
+    <rect x="537" y="55" width="36" height="39" rx="5"/>
+    <rect x="579" y="55" width="36" height="39" rx="5"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="219" y="81">a</text><text x="261" y="81">b</text>
+    <text x="303" y="81">ba</text><text x="345" y="81">bb</text>
+    <text x="387" y="81">c</text><text x="429" y="81">d</text>
+    <text x="471" y="81">e</text><text x="513" y="81" style="fill:white;font-weight:bold">f</text>
+    <text x="555" y="81">g</text><text x="597" y="81">h</text>
+  </g>
+  <text x="201" y="129" class="mono">Article 5(1)(f)</text>
+  <path d="M513 94v16" stroke="#a12a2a" stroke-width="2"/>
+  <text x="513" y="131" text-anchor="middle" style="font-weight:bold">RED</text>
+</svg>

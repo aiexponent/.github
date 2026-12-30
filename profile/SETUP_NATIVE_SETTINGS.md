@@ -1,35 +1,25 @@
-# GitHub Organization Native Settings & Brand Customization Guide
+# AiExponent profile settings
 
-This operational playbook details the setup and maintenance of native GitHub Organization features for [github.com/aiexponent](https://github.com/aiexponent).
+The [organization homepage](https://github.com/aiexponent) uses [profile/README.md](README.md). The [repository homepage](../README.md) explains the shared workflows. The settings below are managed separately on GitHub.
 
-Because GitHub reserves organization-level pinning, domain DNS challenges, and individual public membership to authenticated organization owners and members via the GitHub Web UI, follow the steps below to configure each native feature.
+## 1. Pin the four released tools
 
----
+Keep the order consistent with the profile so visitors can find the same repositories below the README. Suggested pin order and short descriptions follow.
 
-## 1. Pin 5 Flagship Repositories
+| Repository | Description |
+| --- | --- |
+| [litmusai](https://github.com/aiexponent/litmusai) | Screen AI use cases offline for EU AI Act Article 5. Export findings as JSON or SARIF. |
+| [riskforge](https://github.com/aiexponent/riskforge) | Record risks and controls for Article 9. Export a Risk Management File with an audit trail. |
+| [rag-benchmarking](https://github.com/aiexponent/rag-benchmarking) | Measure retrieval quality, answer relevance and faithfulness in RAG systems. |
+| [license-compliance-checker](https://github.com/aiexponent/license-compliance-checker) | Check dependency and model licenses against policy and export a software bill of materials. |
 
-Showcase the 5 flagship EU AI Act compliance tools front-and-center and remove internal housekeeping repositories from the top-level repository showcase.
-
-### Steps:
-1. Navigate to the organization front page: **[https://github.com/aiexponent](https://github.com/aiexponent)**.
-2. Sign in as an organization owner (`apundhir`).
-3. Click **"Customize your pins"** (or **"Pin repositories"**).
-4. Select the **5 flagship repositories**:
-   - [x] **`litmusai`** (Article 5 Prohibited Practices Screener)
-   - [x] **`riskforge`** (Article 9 Risk Management File Generator)
-   - [x] **`license-compliance-checker`** (Article 53 GPAI Model & Dependency Scanner)
-   - [x] **`rag-benchmarking`** (Article 15 Accuracy & Robustness Harness)
-   - [x] **`agentic-document-analyser`** (Article 9 Multi-Agent Document Pipeline)
-5. Ensure **`.github`** is **unselected** so internal templates and profile assets do not occupy showcase slots.
-6. Drag and reorder the cards if desired, then click **"Save pins"**.
-
----
+An organization owner can customize the pins on the [overview page](https://github.com/aiexponent). Leave `.github` out of the showcase. If you pin [agentic-document-analyser](https://github.com/aiexponent/agentic-document-analyser), place it last and start its description with **Alpha** to match the experimental section.
 
 ## 2. Verify Organization Domain (`aiexponent.com`)
 
 Domain verification establishes institutional authenticity and displays the green **"Verified"** checkmark badge next to `aiexponent.com` on the organization profile sidebar.
 
-### Steps:
+### Steps
 1. Navigate to Organization Domain Settings: **[https://github.com/organizations/aiexponent/settings/domains](https://github.com/organizations/aiexponent/settings/domains)**.
 2. Under **"Verified and approved domains"**, click **"Add a domain"**.
 3. Enter `aiexponent.com` and click **"Add domain"**.
@@ -47,7 +37,7 @@ Domain verification establishes institutional authenticity and displays the gree
 
 By default, GitHub sets organization membership visibility to "Private". Changing this to "Public" shows founder and maintainer profile avatars under the **"People"** section on the organization front page, establishing credibility and active ownership.
 
-### Steps:
+### Steps
 1. Navigate to the People management page: **[https://github.com/orgs/aiexponent/people](https://github.com/orgs/aiexponent/people)**.
 2. Locate your member account (`apundhir`).
 3. In the **"Organization visibility"** column, click the dropdown currently set to **"Private"** and select **"Public"**.
@@ -59,11 +49,9 @@ By default, GitHub sets organization membership visibility to "Private". Changin
 
 Consistent repository topics maximize discoverability across GitHub Explore and search queries.
 
-### Standard Baseline:
-All 5 repositories share the core governance baseline:
-`eu-ai-act`, `ai-governance`, `responsible-ai`, `compliance`, `python`, `cli`
+Use topics that match each repository. The document analyser is an experimental service, so omit the `cli` topic.
 
-### Topics per Repository:
+### Suggested topics by repository
 
 | Repository | Settings Link | Full Topic List |
 | :--- | :--- | :--- |
@@ -71,7 +59,7 @@ All 5 repositories share the core governance baseline:
 | **`riskforge`** | [Edit About](https://github.com/aiexponent/riskforge) | `ai-compliance`, `ai-governance`, `ai-safety`, `aiexponent`, `apache-2-0`, `article-9`, `cli`, `compliance`, `eu-ai-act`, `iso-42001`, `nist-ai-rmf`, `open-source`, `python`, `responsible-ai`, `risk-assessment`, `risk-management` |
 | **`license-compliance-checker`** | [Edit About](https://github.com/aiexponent/license-compliance-checker) | `ai-compliance`, `ai-governance`, `ai-safety`, `aiexponent`, `apache-2-0`, `article-53`, `cli`, `compliance`, `cyclonedx`, `eu-ai-act`, `gpai`, `huggingface`, `license-compliance`, `model-cards`, `open-source`, `python`, `responsible-ai`, `sbom`, `spdx` |
 | **`rag-benchmarking`** | [Edit About](https://github.com/aiexponent/rag-benchmarking) | `agentic-ai`, `ai-compliance`, `ai-governance`, `ai-safety`, `aiexponent`, `apache-2-0`, `article-15`, `cli`, `compliance`, `eu-ai-act`, `faithfulness`, `langchain`, `llamaindex`, `llm-evaluation`, `open-source`, `python`, `rag`, `rag-evaluation`, `responsible-ai` |
-| **`agentic-document-analyser`** | [Edit About](https://github.com/aiexponent/agentic-document-analyser) | `agentic-workflow`, `ai-compliance`, `ai-governance`, `ai-safety`, `article-9`, `compliance`, `docker`, `document-analysis`, `eu-ai-act`, `fireworks-ai`, `layout-analysis`, `multi-agent`, `ocr`, `open-source`, `pdf-processing`, `responsible-ai`, `risk-management` |
+| **`agentic-document-analyser`** | [Edit About](https://github.com/aiexponent/agentic-document-analyser) | `agentic-workflow`, `ai-compliance`, `ai-governance`, `ai-safety`, `compliance`, `docker`, `document-analysis`, `eu-ai-act`, `fireworks-ai`, `layout-analysis`, `multi-agent`, `ocr`, `open-source`, `pdf-processing`, `responsible-ai`, `risk-management` |
 
 To update topics:
 1. Open the repository page in your browser.
@@ -84,27 +72,27 @@ To update topics:
 
 Standardized 1280×640 PNG cards have been generated and version-controlled under `profile/brand/social-cards/` in both **Dark (Obsidian `#0F1419`)** and **Light (Warm Sand `#FAF7F2`)** variants (with backwards-compatible mirrors in `profile/social-previews/`).
 
-### Repository Social Preview Upload Matrix:
+### Social preview files
 
 Upload your preferred theme variant (Dark recommended for enterprise developer branding, or Light for daytime high-key appearance) to each repository's settings:
 
 | Repository | Dark Variant (Obsidian) | Light Variant (Sand) | Direct Settings Upload Link |
 | :--- | :--- | :--- | :--- |
-| **`aiexponent/.github`** (Org & Profile) | [`social-cards/dark/og-aiexponent-org.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/dark/og-aiexponent-org.png) | [`social-cards/light/og-aiexponent-org.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/light/og-aiexponent-org.png) | [https://github.com/aiexponent/.github/settings](https://github.com/aiexponent/.github/settings) |
-| **`litmusai`** | [`social-cards/dark/og-litmusai.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/dark/og-litmusai.png) | [`social-cards/light/og-litmusai.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/light/og-litmusai.png) | [https://github.com/aiexponent/litmusai/settings](https://github.com/aiexponent/litmusai/settings) |
-| **`riskforge`** | [`social-cards/dark/og-riskforge.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/dark/og-riskforge.png) | [`social-cards/light/og-riskforge.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/light/og-riskforge.png) | [https://github.com/aiexponent/riskforge/settings](https://github.com/aiexponent/riskforge/settings) |
-| **`license-compliance-checker`** | [`social-cards/dark/og-license-compliance-checker.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/dark/og-license-compliance-checker.png) | [`social-cards/light/og-license-compliance-checker.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/light/og-license-compliance-checker.png) | [https://github.com/aiexponent/license-compliance-checker/settings](https://github.com/aiexponent/license-compliance-checker/settings) |
-| **`rag-benchmarking`** | [`social-cards/dark/og-rag-benchmarking.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/dark/og-rag-benchmarking.png) | [`social-cards/light/og-rag-benchmarking.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/light/og-rag-benchmarking.png) | [https://github.com/aiexponent/rag-benchmarking/settings](https://github.com/aiexponent/rag-benchmarking/settings) |
-| **`agentic-document-analyser`** | [`social-cards/dark/og-agentic-document-analyser.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/dark/og-agentic-document-analyser.png) | [`social-cards/light/og-agentic-document-analyser.png`](file:///Users/ajayp/Code/github/profile/brand/social-cards/light/og-agentic-document-analyser.png) | [https://github.com/aiexponent/agentic-document-analyser/settings](https://github.com/aiexponent/agentic-document-analyser/settings) |
+| **`aiexponent/.github`** (Org & Profile) | [`social-cards/dark/og-aiexponent-org.png`](brand/social-cards/dark/og-aiexponent-org.png) | [`social-cards/light/og-aiexponent-org.png`](brand/social-cards/light/og-aiexponent-org.png) | [https://github.com/aiexponent/.github/settings](https://github.com/aiexponent/.github/settings) |
+| **`litmusai`** | [`social-cards/dark/og-litmusai.png`](brand/social-cards/dark/og-litmusai.png) | [`social-cards/light/og-litmusai.png`](brand/social-cards/light/og-litmusai.png) | [https://github.com/aiexponent/litmusai/settings](https://github.com/aiexponent/litmusai/settings) |
+| **`riskforge`** | [`social-cards/dark/og-riskforge.png`](brand/social-cards/dark/og-riskforge.png) | [`social-cards/light/og-riskforge.png`](brand/social-cards/light/og-riskforge.png) | [https://github.com/aiexponent/riskforge/settings](https://github.com/aiexponent/riskforge/settings) |
+| **`license-compliance-checker`** | [`social-cards/dark/og-license-compliance-checker.png`](brand/social-cards/dark/og-license-compliance-checker.png) | [`social-cards/light/og-license-compliance-checker.png`](brand/social-cards/light/og-license-compliance-checker.png) | [https://github.com/aiexponent/license-compliance-checker/settings](https://github.com/aiexponent/license-compliance-checker/settings) |
+| **`rag-benchmarking`** | [`social-cards/dark/og-rag-benchmarking.png`](brand/social-cards/dark/og-rag-benchmarking.png) | [`social-cards/light/og-rag-benchmarking.png`](brand/social-cards/light/og-rag-benchmarking.png) | [https://github.com/aiexponent/rag-benchmarking/settings](https://github.com/aiexponent/rag-benchmarking/settings) |
+| **`agentic-document-analyser`** | [`social-cards/dark/og-agentic-document-analyser.png`](brand/social-cards/dark/og-agentic-document-analyser.png) | [`social-cards/light/og-agentic-document-analyser.png`](brand/social-cards/light/og-agentic-document-analyser.png) | [https://github.com/aiexponent/agentic-document-analyser/settings](https://github.com/aiexponent/agentic-document-analyser/settings) |
 
-### How to upload to GitHub settings:
+### Uploading a social preview
 1. Open the settings link above for each repository.
 2. Scroll down to the **"Social preview"** section (under General repository settings).
 3. Click **"Edit"** → **"Upload an image..."**.
 4. Select the matching 1280×640 PNG file from `profile/brand/social-cards/dark/` (or `profile/brand/social-cards/light/`).
 5. GitHub will immediately display the card in the preview box and unfurl it whenever repository URLs are shared.
 
-### Dynamic Theme-Aware Markdown Embedding:
+### Theme-aware Markdown
 In repository READMEs and documentation pages, both variants can be embedded dynamically using GitHub's native picture switcher:
 
 ```html
@@ -114,5 +102,3 @@ In repository READMEs and documentation pages, both variants can be embedded dyn
   <img src="https://raw.githubusercontent.com/aiexponent/.github/main/profile/brand/social-cards/dark/og-litmusai.png" alt="LitmusAI" width="100%"/>
 </picture>
 ```
-
-
