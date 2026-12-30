@@ -57,7 +57,7 @@ pip install rag-benchmarking
 ## License Compliance Checker
 
 **Article 53 · Model documentation**<br>
-Scan a project for software and model licenses, check them against a policy and export a software bill of materials (SBOM). The sample shows three of the loan scoring project’s eight packages. The command below scans local files only.
+Scan a project for software and model licenses, check them against a policy and export a software bill of materials (SBOM). The sample shows three of the loan scoring project’s eight packages. The command below skips online license lookups. If you set `LCC_OPA_URL`, the policy check still sends scan data to that server. Unset it to skip that request.
 
 <a href="https://aiexponent.com/samples/license-compliance-checker/sbom.cdx.json"><img src="https://raw.githubusercontent.com/aiexponent/.github/main/profile/assets/overview/license-compliance-checker.svg" width="100%" alt="Three of eight packages in the CycloneDX SBOM. FastAPI uses MIT, Uvicorn uses BSD-3-Clause and XGBoost uses Apache-2.0."></a>
 
