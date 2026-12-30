@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="152" viewBox="0 0 640 152" role="img" aria-labelledby="title">
+  <title id="title">RAG Benchmarking sample · Retrieval scores at k = 3 on ten questions</title>
+  <style>
+    text { font: 20px "Inter", "Helvetica Neue", Arial, sans-serif; fill: #0a1216 }
+    .metric { font-size: 48px; font-weight: 700; letter-spacing: -1px; fill: #faf7f2 }
+    .label { font-size: 19px; fill: #a9d8e1 }
+    .mono { font: 19px "JetBrains Mono", Menlo, monospace }
+    .paper { fill: #faf7f2 }
+    .line { stroke: #7fa9b1; stroke-width: 2; fill: none }
+    .accent { fill: #0d5463 }
+    .track { fill: #d8eaed }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #eaf1f2 }
+      .paper { fill: #0a1216 }
+      .accent { fill: #5db7c8 }
+      .track { fill: #2a3f49 }
+    }
+  </style>
+  <rect width="640" height="152" rx="9" class="paper"/>
+  <path d="M9 0H178V152H9a9 9 0 0 1-9-9V9a9 9 0 0 1 9-9" fill="#0d5463"/>
+  <text x="89" y="73" text-anchor="middle" class="metric">10</text>
+  <text x="89" y="109" text-anchor="middle" class="label">questions</text>
+  <text x="202" y="35">Precision@3</text>
+  <text x="202" y="67">Recall@3</text>
+  <text x="202" y="99">MRR</text>
+  <text x="202" y="131">nDCG@3</text>
+  <!-- Normalised metrics, 200 units = 1.0 -->
+  <rect class="track" x="335" y="22" width="200" height="13"/>
+  <rect class="track" x="335" y="54" width="200" height="13"/>
+  <rect class="track" x="335" y="86" width="200" height="13"/>
+  <rect class="track" x="335" y="118" width="200" height="13"/>
+  <g class="accent">
+    <rect x="335" y="22" width="106.67" height="13"/>
+    <rect x="335" y="54" width="200" height="13"/>
+    <rect x="335" y="86" width="156.67" height="13"/>
+    <rect x="335" y="118" width="168.75" height="13"/>
+  </g>
+  <g text-anchor="end">
+    <text x="616" y="35" class="mono">0.533</text>
+    <text x="616" y="67" class="mono">1.000</text>
+    <text x="616" y="99" class="mono">0.783</text>
+    <text x="616" y="131" class="mono">0.844</text>
+  </g>
+</svg>

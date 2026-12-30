@@ -1,9 +1,14 @@
-# aiexponent/.github
+<a href="https://github.com/aiexponent"><img src="profile/assets/overview/banner.svg" width="100%" alt="AiExponent · Evidence as code. Open-source tools for the EU AI Act."></a>
 
-Org-level defaults for every repo under `aiexponent`. Two kinds of thing live here:
+# AiExponent on GitHub
 
-- **Community health files** at the root and in `.github/`: code of conduct, contributing guide, security policy, issue forms, PR template, and the org profile under `profile/`. GitHub serves these to any repo in the org that does not carry its own copy.
-- **Reusable workflows** in `.github/workflows/`, called by the repos rather than copied into them, plus starter files in `workflow-templates/` so a new repo can add them from the Actions tab in one click.
+Looking for our tools? [Browse the projects and sample reports](profile/README.md) or [read the installation guide](https://aiexponent.com/docs/install).
+
+This repository holds the shared files for [AiExponent](https://github.com/aiexponent).
+
+- **Organization profile** · Edit [profile/README.md](profile/README.md) and its [illustrations](profile/assets/overview/). Keep the charts and alt text in sync with the linked sample reports. See [profile settings](profile/SETUP_NATIVE_SETTINGS.md) for pins and social previews.
+- **Community defaults** · [Contributing](CONTRIBUTING.md), [security policy](SECURITY.md), [code of conduct](CODE_OF_CONDUCT.md), [issue forms](.github/ISSUE_TEMPLATE/) and [pull request template](.github/pull_request_template.md).
+- **GitHub Actions** · [Reusable workflows](.github/workflows/) and [starter templates](workflow-templates/) for projects across the organization.
 
 ## Design rule for the workflows
 

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="152" viewBox="0 0 640 152" role="img" aria-labelledby="title">
+  <title id="title">Agentic Document Analyser · Proposed workflow from a PDF or image through a hosted model to JSON</title>
+  <style>
+    text { font: 20px "Inter", "Helvetica Neue", Arial, sans-serif; fill: #0a1216 }
+    .metric { font-size: 48px; font-weight: 700; letter-spacing: -1px; fill: #faf7f2 }
+    .label { font-size: 19px; fill: #a9d8e1 }
+    .mono { font: 19px "JetBrains Mono", Menlo, monospace }
+    .paper { fill: #faf7f2 }
+    .line { stroke: #7fa9b1; stroke-width: 2; fill: none }
+    .accent { fill: #0d5463 }
+    .track { fill: #d8eaed }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #eaf1f2 }
+      .paper { fill: #0a1216 }
+      .accent { fill: #5db7c8 }
+      .track { fill: #2a3f49 }
+    }
+  </style>
+  <rect width="640" height="152" rx="9" class="paper"/>
+  <path d="M9 0H178V152H9a9 9 0 0 1-9-9V9a9 9 0 0 1 9-9" fill="#0d5463"/>
+  <text x="89" y="73" text-anchor="middle" class="metric" style="font-size:42px">Alpha</text>
+  <text x="89" y="109" text-anchor="middle" class="label">workflow</text>
+  <path class="line" d="M296 57h44l-8-7m8 7-8 7m130-7h44l-8-7m8 7-8 7"/>
+  <g class="track">
+    <path d="M225 24h35l18 18v48h-53Z"/>
+    <rect x="528" y="27" width="68" height="60" rx="7"/>
+  </g>
+  <g stroke-width="3" stroke="currentColor" fill="none" stroke-linejoin="round" class="drawing">
+    <style>
+      .drawing { color: #0d5463 }
+      @media (prefers-color-scheme: dark) { .drawing { color: #5db7c8 } }
+    </style>
+    <path d="M225 24h35l18 18v48h-53ZM260 24v18h18M235 53h33m-33 11h33m-33 11h20"/>
+    <path d="M372 42q0-10 10-10h38q10 0 10 10v29q0 10-10 10h-38q-10 0-10-10ZM361 47h11m-11 19h11m58-19h11m-11 19h11m-49-45v11m18-11v11m-18 49v11m18-11v11"/>
+    <path d="M383 57q18-26 36 0-18 26-36 0Z"/>
+    <circle cx="401" cy="57" r="4" class="accent"/>
+  </g>
+  <text x="562" y="68" class="mono accent" style="font-size:34px" text-anchor="middle">{ }</text>
+  <g text-anchor="middle">
+    <text x="251" y="129">PDF or image</text>
+    <text x="401" y="129">Hosted model</text>
+    <text x="562" y="129">JSON</text>
+  </g>
+</svg>
